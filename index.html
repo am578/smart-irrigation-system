@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مراقبة الري الذكي — ESP32-S3</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --card: #ffffff;
+      --text: #16201b;
+      --muted: #5c6d64;
+      --accent: #1f7a5c;
+      --warn: #d97706;
+      --danger: #dc2626;
+      --border: #e2e8e4;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); padding: 24px; }
+    .container { max-width: 1000px; margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+    h1 { margin: 0; font-size: 1.5rem; }
+    .badge { padding: 6px 12px; border-radius: 999px; font-size: 0.85rem; background: #e6f4ee; color: var(--accent); font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
+    .card.ai { border: 2px solid var(--accent); }
+    .label { color: var(--muted); font-size: 0.85rem; margin-bottom: 6px; }
+    .value { font-size: 1.7rem; font-weight: 700; }
+    .sub { font-size: 0.8rem; color: var(--muted); margin-top: 6px; }
+    .status-dry { color: var(--danger); }
+    .status-ok { color: var(--accent); }
+    .status-wet { color: var(--accent); }
+    .status-warn { color: var(--warn); }
+    .chart-box { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+    .controls { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 14px; font-size: 0.9rem; }
+    input { width: 90px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>لوحة مراقبة الري الذكي</h1>
+        <div class="sub" id="lastUpdate">بانتظار البيانات من Firebase...</div>
+      </div>
+      <span class="badge" id="connStatus">متصل بـ Realtime Database</span>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <div class="label">القراءة الخام (raw)</div>
+        <div class="value" id="rawVal">--</div>
+        <div class="sub">قيمة ADC من الحساس</div>
+      </div>
+      <div class="card">
+        <div class="label">نسبة الرطوبة المحسوبة</div>
+        <div class="value" id="moistVal">--%</div>
+        <div class="sub" id="calInfo">معايرة: DRY=4095, WET=50</div>
+      </div>
+      <div class="card">
+        <div class="label">حالة التربة (قاعدة بسيطة)</div>
+        <div class="value" id="decisionVal">--</div>
+        <div class="sub" id="decisionReason">تحليل القراءة الحالية...</div>
+      </div>
+      <div class="card ai">
+        <div class="label">توقع النموذج (AI) بعد 30 دقيقة</div>
+        <div class="value" id="aiVal">--</div>
+        <div class="sub" id="aiSub">بانتظار التوقع من النموذج...</div>
+      </div>
+      <div class="card">
+        <div class="label">عدد القراءات المسجلة</div>
+        <div class="value" id="countVal">0</div>
+        <div class="sub">آخر 30 قراءة في الرسم</div>
+      </div>
+    </div>
+
+    <div class="chart-box">
+      <canvas id="moistureChart" height="100"></canvas>
+      <div class="controls">
+        <label>DRY: <input type="number" id="dryInput" value="4095" /></label>
+        <label>WET: <input type="number" id="wetInput" value="50" /></label>
+        <label>عتبة السقي (%): <input type="number" id="threshInput" value="35" /></label>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    import { getDatabase, ref, query, orderByKey, limitToLast, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+
+    const firebaseConfig = {
+      databaseURL: "https://smart-irrigation-25dcb-default-rtdb.europe-west1.firebasedatabase.app"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getDatabase(app);
+    const readingsRef = query(ref(db, "readings"), orderByKey(), limitToLast(30));
+    const predictionRef = ref(db, "prediction");
+
+    const dryInput = document.getElementById("dryInput");
+    const wetInput = document.getElementById("wetInput");
+    const threshInput = document.getElementById("threshInput");
+
+    let latestRecords = [];
+
+    const ctx = document.getElementById("moistureChart").getContext("2d");
+    const chart = new Chart(ctx, {
+      type: "line",
+      data: {
+        labels: [],
+        datasets: [{
+          label: "الرطوبة (%)",
+          data: [],
+          borderColor: "#1f7a5c",
+          backgroundColor: "rgba(31, 122, 92, 0.12)",
+          tension: 0.3,
+          fill: true
+        }]
+      },
+      options: {
+        responsive: true,
+        scales: { y: { min: 0, max: 100 } }
+      }
+    });
+
+    function calcMoisture(raw, dry, wet) {
+      if (dry === wet) return 0;
+      const pct = ((dry - raw) / (dry - wet)) * 100;
+      return Math.max(0, Math.min(100, Math.round(pct)));
+    }
+
+    function evaluateIrrigation(moist, prevMoist, threshold) {
+      const rate = prevMoist !== null ? moist - prevMoist : 0;
+      if (moist < threshold) {
+        return { text: "يحتاج سقي", cls: "status-dry", reason: `الرطوبة (${moist}%) أقل من العتبة (${threshold}%)` };
+      }
+      if (moist < threshold + 15 && rate < -5) {
+        return { text: "تنبيه قريب", cls: "status-warn", reason: `الرطوبة تنخفض بسرعة (${rate}%)` };
+      }
+      if (moist > 85) {
+        return { text: "رطوبة عالية", cls: "status-wet", reason: "التربة/الوسط مشبع بالماء حالياً" };
+      }
+      return { text: "مستقر", cls: "status-ok", reason: "مستوى الرطوبة مناسب ولا يحتاج سقي الآن" };
+    }
+
+    function render() {
+      if (!latestRecords.length) return;
+      const dry = Number(dryInput.value) || 4095;
+      const wet = Number(wetInput.value) || 50;
+      const thresh = Number(threshInput.value) || 35;
+
+      document.getElementById("calInfo").textContent = `معايرة: DRY=${dry}, WET=${wet}`;
+      document.getElementById("countVal").textContent = latestRecords.length;
+
+      const moistSeries = latestRecords.map(r => calcMoisture(r.raw, dry, wet));
+      const labels = latestRecords.map(r => {
+        const d = new Date((Number(r.ts) || 0) * 1000);
+        return d.toLocaleTimeString("ar-DZ", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+      });
+
+      const last = latestRecords[latestRecords.length - 1];
+      const lastMoist = moistSeries[moistSeries.length - 1];
+      const prevMoist = moistSeries.length > 1 ? moistSeries[moistSeries.length - 2] : null;
+
+      document.getElementById("rawVal").textContent = last.raw;
+      document.getElementById("moistVal").textContent = `${lastMoist}%`;
+      document.getElementById("lastUpdate").textContent = `آخر تحديث: ${labels[labels.length - 1]} (ts: ${last.ts})`;
+
+      const dec = evaluateIrrigation(lastMoist, prevMoist, thresh);
+      const decEl = document.getElementById("decisionVal");
+      decEl.textContent = dec.text;
+      decEl.className = `value ${dec.cls}`;
+      document.getElementById("decisionReason").textContent = dec.reason;
+
+      chart.data.labels = labels;
+      chart.data.datasets[0].data = moistSeries;
+      chart.update();
+    }
+
+    [dryInput, wetInput, threshInput].forEach(el => el.addEventListener("input", render));
+
+    onValue(readingsRef, (snapshot) => {
+      const val = snapshot.val();
+      if (!val) return;
+      latestRecords = Object.values(val)
+        .filter(item => item && typeof item.raw === "number")
+        .sort((a, b) => (Number(a.ts) || 0) - (Number(b.ts) || 0));
+      render();
+    });
+
+    onValue(predictionRef, (snapshot) => {
+      const p = snapshot.val();
+      const el = document.getElementById("aiVal");
+      const sub = document.getElementById("aiSub");
+      if (!p) {
+        el.textContent = "--";
+        sub.textContent = "بانتظار التوقع من النموذج...";
+        return;
+      }
+      el.textContent = p.irrigate ? "اسقي" : "لا تسقي";
+      el.className = "value " + (p.irrigate ? "status-dry" : "status-ok");
+      const t = new Date((Number(p.updated) || 0) * 1000).toLocaleTimeString("ar-DZ");
+      sub.textContent = `الحالي ${p.current_pct}% ← المتوقع ${p.predicted_pct}% (تحديث ${t})`;
+    });
+  </script>
+</body>
+</html>

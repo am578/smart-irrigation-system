@@ -1,0 +1,1684 @@
+{
+  "readings": {
+    "-P85APOBIOEceJJ1tL8J": {
+      "raw": 4095,
+      "ts": 2
+    },
+    "-P85ASH8FYIeO1aL6-t6": {
+      "raw": 4095,
+      "ts": 1796473737
+    },
+    "-P85AV1gtgTx1hXyopyP": {
+      "raw": 4095,
+      "ts": 1796473748
+    },
+    "-P85AXzXuP64mXIj1axn": {
+      "raw": 4095,
+      "ts": 1796473761
+    },
+    "-P85A_m4rX7X5kdJtmuR": {
+      "raw": 4095,
+      "ts": 1796473772
+    },
+    "-P85AcW7CeonktowgNzr": {
+      "raw": 4095,
+      "ts": 1796473783
+    },
+    "-P85AfGNKiojwYirTARZ": {
+      "raw": 4095,
+      "ts": 1796473794
+    },
+    "-P85Ai1koBXgmM-l4iQq": {
+      "raw": 4095,
+      "ts": 1796473806
+    },
+    "-P85AkoReCuhuBo1t-0p": {
+      "raw": 4095,
+      "ts": 1796473817
+    },
+    "-P85An_tkLkiiGXibDZ5": {
+      "raw": 4095,
+      "ts": 1796473829
+    },
+    "-P85AqKy0s59AdglXzzX": {
+      "raw": 4095,
+      "ts": 1796473840
+    },
+    "-P85AtR4oh3Hpvl1cVYg": {
+      "raw": 4095,
+      "ts": 1796473851
+    },
+    "-P85AxXoE8VWX9dAGyek": {
+      "raw": 4095,
+      "ts": 1796473864
+    },
+    "-P85B0O8C_k3OQSs7Sk8": {
+      "raw": 4095,
+      "ts": 1796473883
+    },
+    "-P85BA7SK6IW8z6ha9Nt": {
+      "raw": 4095,
+      "ts": 1796473916
+    },
+    "-P85BFlunQFv7UzHZQnr": {
+      "raw": 4095,
+      "ts": 1796473936
+    },
+    "-P85BJI2zoI7YL3XbyDA": {
+      "raw": 4095,
+      "ts": 1796473959
+    },
+    "-P85BNgdP0DuULYWlkEi": {
+      "raw": 4095,
+      "ts": 1796473974
+    },
+    "-P85BSh3S1_QKKdA_7Lq": {
+      "raw": 4095,
+      "ts": 1796473992
+    },
+    "-P85BVjl35U62Fpg--3F": {
+      "raw": 4095,
+      "ts": 1796474012
+    },
+    "-P85B_Gv3qfnYLJCyYOp": {
+      "raw": 4095,
+      "ts": 1796474025
+    },
+    "-P85BdSyy1PgmhzVm2PT": {
+      "raw": 4095,
+      "ts": 1796474044
+    },
+    "-P85BgEbKgHcQ3GBGEiC": {
+      "raw": 4095,
+      "ts": 1796474060
+    },
+    "-P85Bj0HkcM4x6JSr2n7": {
+      "raw": 4095,
+      "ts": 1796474072
+    },
+    "-P85Bls8V1_9deqLlbTB": {
+      "raw": 4095,
+      "ts": 1796474083
+    },
+    "-P85BobXNUBSCarYn6_4": {
+      "raw": 4095,
+      "ts": 1796474095
+    },
+    "-P85BrMcjt237lg80ZOx": {
+      "raw": 4095,
+      "ts": 1796474106
+    },
+    "-P85BvOCH4Bk69o-ESne": {
+      "raw": 4095,
+      "ts": 1796474118
+    },
+    "-P85ByMa6CtZC2XEbS2m": {
+      "raw": 4095,
+      "ts": 1796474135
+    },
+    "-P85C08h-f2gZ45TuXU2": {
+      "raw": 4095,
+      "ts": 1796474146
+    },
+    "-P85C2uk7_Jl04kJmIzM": {
+      "raw": 4095,
+      "ts": 1796474158
+    },
+    "-P85C5gWNQWgqIm6_GiB": {
+      "raw": 4095,
+      "ts": 1796474169
+    },
+    "-P85C8WKlHXtNzMoPGLM": {
+      "raw": 4095,
+      "ts": 1796474180
+    },
+    "-P85CBJPHPMZqhBknGpp": {
+      "raw": 4095,
+      "ts": 1796474192
+    },
+    "-P85CEGywbv_oEef0TH2": {
+      "raw": 4095,
+      "ts": 1796474203
+    },
+    "-P85CH5B1C8O87TCQcfT": {
+      "raw": 4095,
+      "ts": 1796474215
+    },
+    "-P85CJrYQhQo0x75YXHj": {
+      "raw": 4095,
+      "ts": 1796474227
+    },
+    "-P85CMeowK3_-22o8NOo": {
+      "raw": 4095,
+      "ts": 1796474238
+    },
+    "-P85CPOVXtjfhBFtNN3V": {
+      "raw": 4095,
+      "ts": 1796474250
+    },
+    "-P85CSJQB7ShlgN4OJYM": {
+      "raw": 4095,
+      "ts": 1796474261
+    },
+    "-P85CVMGOUg1Im_eHOxq": {
+      "raw": 4095,
+      "ts": 1796474273
+    },
+    "-P85CYS87HtRh3Z5tgDl": {
+      "raw": 4095,
+      "ts": 1796474285
+    },
+    "-P85CaK4uy7h6DV6q4mA": {
+      "raw": 4095,
+      "ts": 1796474298
+    },
+    "-P85CdAMLfCxroFUwgRo": {
+      "raw": 4095,
+      "ts": 1796474310
+    },
+    "-P85CfwSvDyu77cG5Vdr": {
+      "raw": 4095,
+      "ts": 1796474321
+    },
+    "-P85CimmdGDfDzC7_3vg": {
+      "raw": 4095,
+      "ts": 1796474333
+    },
+    "-P85Cs3_QOBlbuAgaDNn": {
+      "raw": 4095,
+      "ts": 1796474360
+    },
+    "-P85CwPZbI8dv04VNhxv": {
+      "raw": 4095,
+      "ts": 1796474383
+    },
+    "-P85CzBMbQfcI1p1r4_t": {
+      "raw": 4095,
+      "ts": 1796474400
+    },
+    "-P85D0y1j3EgCjBazAeK": {
+      "raw": 4095,
+      "ts": 1796474412
+    },
+    "-P85D3lVehu48uLA0mC9": {
+      "raw": 4095,
+      "ts": 1796474423
+    },
+    "-P85D6WBKH3-NJyjp61h": {
+      "raw": 4095,
+      "ts": 1796474435
+    },
+    "-P85D9LAdOZkjIfpc-Uz": {
+      "raw": 4095,
+      "ts": 1796474446
+    },
+    "-P85DC4um4O8R6115BpD": {
+      "raw": 4095,
+      "ts": 1796474457
+    },
+    "-P85DErd19wCfIf3Vufi": {
+      "raw": 4095,
+      "ts": 1796474469
+    },
+    "-P85DHdF_BxuN8gOxqeU": {
+      "raw": 4095,
+      "ts": 1796474480
+    },
+    "-P85DKYKP0wAzv7Ch93K": {
+      "raw": 4095,
+      "ts": 1796474491
+    },
+    "-P85DNMZdVH0LHt0ZCjl": {
+      "raw": 4095,
+      "ts": 1796474503
+    },
+    "-P85DQ8GtXtVMJ-gfTch": {
+      "raw": 4095,
+      "ts": 1796474515
+    },
+    "-P85DSunefVP95nfTXZp": {
+      "raw": 4095,
+      "ts": 1796474526
+    },
+    "-P85Da0J9iotObcVHJWv": {
+      "raw": 4095,
+      "ts": 1796474553
+    },
+    "-P85DfI_NvJHWzHgdpYZ": {
+      "raw": 4095,
+      "ts": 1796474573
+    },
+    "-P85DmoUGRCy3AzMJ1G_": {
+      "raw": 4095,
+      "ts": 1796474593
+    },
+    "-P85Dt0b8KCtCoFo-liJ": {
+      "raw": 4095,
+      "ts": 1796474625
+    },
+    "-P85DyT81D8I3kPq69co": {
+      "raw": 4095,
+      "ts": 1796474653
+    },
+    "-P85E55crKvR8jHWcdvV": {
+      "raw": 4095,
+      "ts": 1796474671
+    },
+    "-P85EJ2ngGvW5IWdisOP": {
+      "raw": 4095,
+      "ts": 1796474704
+    },
+    "-P85EXKVb8CIL0ou0Ox9": {
+      "raw": 4095,
+      "ts": 1796474779
+    },
+    "-P85E_ol8H8OUQLavJw9": {
+      "raw": 4095,
+      "ts": 1796474819
+    },
+    "-P85EcjsYGHkUIe8mn_R": {
+      "raw": 4095,
+      "ts": 1796474832
+    },
+    "-P85Eg0NJG9slrrMBVfW": {
+      "raw": 4095,
+      "ts": 1796474845
+    },
+    "-P85Ej69r80dv4z9cZ1Q": {
+      "raw": 4095,
+      "ts": 1796474858
+    },
+    "-P85EmYWF0xNfTxzMjg1": {
+      "raw": 4095,
+      "ts": 1796474873
+    },
+    "-P85EpjfkVd7h9JE7Wxs": {
+      "raw": 4095,
+      "ts": 1796474884
+    },
+    "-P85EsYVKGvYu45vZuu7": {
+      "raw": 4095,
+      "ts": 1796474897
+    },
+    "-P85EvI_0RkSCNQfADXn": {
+      "raw": 4095,
+      "ts": 1796474909
+    },
+    "-P85Ey3QYuyYrZr6wCiQ": {
+      "raw": 4095,
+      "ts": 1796474920
+    },
+    "-P85F-oNmKKC-UQTChBl": {
+      "raw": 4095,
+      "ts": 1796474931
+    },
+    "-P85F2XjDBQ3zOYoJ2ii": {
+      "raw": 4095,
+      "ts": 1796474943
+    },
+    "-P85F5LLvE7iQG-6nHP_": {
+      "raw": 4095,
+      "ts": 1796474954
+    },
+    "-P85F89vAgtZJICPVlFT": {
+      "raw": 4095,
+      "ts": 1796474965
+    },
+    "-P85FB0BsdRSV11NcN09": {
+      "raw": 4095,
+      "ts": 1796474977
+    },
+    "-P85FDmqqctBwEq3IUFw": {
+      "raw": 4095,
+      "ts": 1796474988
+    },
+    "-P85FGa3bgrAT9-gN2hJ": {
+      "raw": 4095,
+      "ts": 1796475000
+    },
+    "-P85FJMaBFeChI_3mW80": {
+      "raw": 4095,
+      "ts": 1796475011
+    },
+    "-P85FM6We71xWb6jXo22": {
+      "raw": 4095,
+      "ts": 1796475023
+    },
+    "-P85FOtoZMnHNit087gX": {
+      "raw": 4095,
+      "ts": 1796475034
+    },
+    "-P85FRht_HGEpK4OAWqm": {
+      "raw": 4095,
+      "ts": 1796475045
+    },
+    "-P85FUbbDtcDfHP7SEE_": {
+      "raw": 4095,
+      "ts": 1796475057
+    },
+    "-P85FXs0sgtPAxOFof2v": {
+      "raw": 4095,
+      "ts": 1796475069
+    },
+    "-P85FaYDMYq_icQRfR18": {
+      "raw": 4095,
+      "ts": 1796475082
+    },
+    "-P85FeEbZ40-V6OmVu46": {
+      "raw": 4095,
+      "ts": 1796475098
+    },
+    "-P85FgzZRplxEPQ0Kj2k": {
+      "raw": 4095,
+      "ts": 1796475112
+    },
+    "-P85Fjl7VK2rBY1jpwjt": {
+      "raw": 4095,
+      "ts": 1796475124
+    },
+    "-P85FmfmFRaQd_CWpQzC": {
+      "raw": 4095,
+      "ts": 1796475135
+    },
+    "-P85FpT-52p5SEhjocHe": {
+      "raw": 4095,
+      "ts": 1796475147
+    },
+    "-P85FsEikqrAhnvO9Au4": {
+      "raw": 4095,
+      "ts": 1796475158
+    },
+    "-P85Fuzj8brY46Ugj1d1": {
+      "raw": 4095,
+      "ts": 1796475170
+    },
+    "-P85Fxl7330fBf5iIndx": {
+      "raw": 4095,
+      "ts": 1796475181
+    },
+    "-P85G-ZT3Boh0hhSND-V": {
+      "raw": 4095,
+      "ts": 1796475192
+    },
+    "-P85G2JN7JgcI8z_wWA6": {
+      "raw": 4095,
+      "ts": 1796475204
+    },
+    "-P85G553HMRIpYsyILDy": {
+      "raw": 4095,
+      "ts": 1796475215
+    },
+    "-P85G7tHLRcfaLq3DK6w": {
+      "raw": 4095,
+      "ts": 1796475226
+    },
+    "-P85GAdB4iShczGxYYa3": {
+      "raw": 4095,
+      "ts": 1796475238
+    },
+    "-P85GDMTx7PYJVLi5Hzj": {
+      "raw": 4095,
+      "ts": 1796475249
+    },
+    "-P85GG8HDVbM9EF9wl5l": {
+      "raw": 4095,
+      "ts": 1796475260
+    },
+    "-P85GIwYhRclXl1na-WH": {
+      "raw": 4095,
+      "ts": 1796475272
+    },
+    "-P85GLi6SvXA1V6oFCFb": {
+      "raw": 4094,
+      "ts": 1796475283
+    },
+    "-P85GOZOjKUah0sCH328": {
+      "raw": 4095,
+      "ts": 1796475295
+    },
+    "-P85GRJQBb9lNW1Ausnq": {
+      "raw": 4095,
+      "ts": 1796475306
+    },
+    "-P85GU1fSjNzOTQOZc42": {
+      "raw": 4095,
+      "ts": 1796475317
+    },
+    "-P85GWmjXnIWigfqtsrn": {
+      "raw": 4095,
+      "ts": 1796475329
+    },
+    "-P85GZW5T7mDIX3vhL-M": {
+      "raw": 4095,
+      "ts": 1796475340
+    },
+    "-P85GdZPEBfvmhZlJC_O": {
+      "raw": 4095,
+      "ts": 1796475351
+    },
+    "-P85GgHcC-UvNfqLjvfN": {
+      "raw": 4095,
+      "ts": 1796475372
+    },
+    "-P85Gj0CU6vMyCzv9vUR": {
+      "raw": 4095,
+      "ts": 1796475383
+    },
+    "-P85Gljf3t8V6vSWifAz": {
+      "raw": 4095,
+      "ts": 1796475394
+    },
+    "-P85GoZLh_Q4ttrVTZaH": {
+      "raw": 4095,
+      "ts": 1796475405
+    },
+    "-P85GrJPCTs-7VfB2fQP": {
+      "raw": 4095,
+      "ts": 1796475417
+    },
+    "-P85Gu3QhRHO53U-EXj_": {
+      "raw": 4095,
+      "ts": 1796475428
+    },
+    "-P85GwwLxZ0QT91PAP0-": {
+      "raw": 4095,
+      "ts": 1796475440
+    },
+    "-P85Gzeq02BCzZgH0E6N": {
+      "raw": 4095,
+      "ts": 1796475451
+    },
+    "-P85H1WNGGFrM8R2YCez": {
+      "raw": 4095,
+      "ts": 1796475462
+    },
+    "-P85H4GBZ6Kca2vqd6JV": {
+      "raw": 4095,
+      "ts": 1796475474
+    },
+    "-P85H71rqTfIFNeq1T-_": {
+      "raw": 4095,
+      "ts": 1796475485
+    },
+    "-P85H9q9oEVqucctvd0d": {
+      "raw": 4095,
+      "ts": 1796475497
+    },
+    "-P85HCbeqYngyHrpi5DD": {
+      "raw": 4095,
+      "ts": 1796475508
+    },
+    "-P85HFMZY7cp-hpQePH7": {
+      "raw": 4095,
+      "ts": 1796475519
+    },
+    "-P85HI8DJFBNKD61U_pF": {
+      "raw": 4095,
+      "ts": 1796475531
+    },
+    "-P85HKuq3Q3dy4Tm3GAt": {
+      "raw": 4095,
+      "ts": 1796475542
+    },
+    "-P85HNey5WoBBrL_9M5F": {
+      "raw": 4095,
+      "ts": 1796475553
+    },
+    "-P85HQZL64ubZZB1-BdB": {
+      "raw": 4095,
+      "ts": 1796475565
+    },
+    "-P85HTOGf1tGzZFbH7as": {
+      "raw": 4095,
+      "ts": 1796475577
+    },
+    "-P85HW8FuX_iyr4S-N2O": {
+      "raw": 4095,
+      "ts": 1796475588
+    },
+    "-P85HYukcjcv3IyWbORd": {
+      "raw": 4095,
+      "ts": 1796475599
+    },
+    "-P85HamursJfoPkJkH1C": {
+      "raw": 4095,
+      "ts": 1796475611
+    },
+    "-P85Hdjdf6xgpcKVB-Yd": {
+      "raw": 4095,
+      "ts": 1796475623
+    },
+    "-P85HgXkm4yikHLdB_ZQ": {
+      "raw": 4095,
+      "ts": 1796475635
+    },
+    "-P85HjL1pu_-lTi8wxPE": {
+      "raw": 4095,
+      "ts": 1796475646
+    },
+    "-P85HmElowHNjBZ9Tnlj": {
+      "raw": 4095,
+      "ts": 1796475658
+    },
+    "-P85Hp0MUJvxTmgPUJ7-": {
+      "raw": 4095,
+      "ts": 1796475670
+    },
+    "-P85Hrq7MtlYYclOgZoy": {
+      "raw": 4095,
+      "ts": 1796475681
+    },
+    "-P85HudNR_ApcJL4Ejbh": {
+      "raw": 4095,
+      "ts": 1796475692
+    },
+    "-P85HxUSgQ4PgKltNUqM": {
+      "raw": 4095,
+      "ts": 1796475704
+    },
+    "-P85I-G5c7KEMzkVByCF": {
+      "raw": 4095,
+      "ts": 1796475715
+    },
+    "-P85I21uudQR_5tyiK4s": {
+      "raw": 4095,
+      "ts": 1796475727
+    },
+    "-P85I4prdeI7r_tUdujW": {
+      "raw": 4095,
+      "ts": 1796475738
+    },
+    "-P85I7a2Db_u9QJx5JnF": {
+      "raw": 4095,
+      "ts": 1796475750
+    },
+    "-P85IAT0V1jm0j6L--qp": {
+      "raw": 4095,
+      "ts": 1796475761
+    },
+    "-P85IDD1KcXUtaDZnQlD": {
+      "raw": 4095,
+      "ts": 1796475773
+    },
+    "-P85IFzSrDqU5xvzlFkG": {
+      "raw": 4095,
+      "ts": 1796475784
+    },
+    "-P85IJbdpLXvHXsarbFj": {
+      "raw": 4095,
+      "ts": 1796475795
+    },
+    "-P85IMT3l43TVt8lzv_D": {
+      "raw": 4095,
+      "ts": 1796475810
+    },
+    "-P85IPHtN4WamWcsqAEr": {
+      "raw": 4095,
+      "ts": 1796475822
+    },
+    "-P85IS4yhHH0TyvYfnZT": {
+      "raw": 4095,
+      "ts": 1796475834
+    },
+    "-P85IUrg34hAky_oS19v": {
+      "raw": 4095,
+      "ts": 1796475845
+    },
+    "-P85IXeqfVe2a0FJOOGQ": {
+      "raw": 4095,
+      "ts": 1796475856
+    },
+    "-P85I_PeCtdnhgNOhI72": {
+      "raw": 4095,
+      "ts": 1796475868
+    },
+    "-P85IcESkWVH8tR4j18L": {
+      "raw": 4095,
+      "ts": 1796475879
+    },
+    "-P85Iey3iFYAj3I0xWv5": {
+      "raw": 4095,
+      "ts": 1796475890
+    },
+    "-P85IhhxuntfFzk3t3Dp": {
+      "raw": 4095,
+      "ts": 1796475902
+    },
+    "-P85IkRM6-AKuRfEbQ7y": {
+      "raw": 4095,
+      "ts": 1796475913
+    },
+    "-P85InAEY3S2nsiCnj6c": {
+      "raw": 4095,
+      "ts": 1796475924
+    },
+    "-P85IpwIsqmDNjzhhuJ_": {
+      "raw": 4095,
+      "ts": 1796475935
+    },
+    "-P85Isi06SNro69bcsn5": {
+      "raw": 4095,
+      "ts": 1796475947
+    },
+    "-P85IvWKFLriXXpE99BC": {
+      "raw": 4095,
+      "ts": 1796475958
+    },
+    "-P85IyHrpzVgidYLDjFI": {
+      "raw": 4095,
+      "ts": 1796475970
+    },
+    "-P85J03NzH_2ZqlKiFOs": {
+      "raw": 4095,
+      "ts": 1796475981
+    },
+    "-P85J2nAErG1dH6pcqAc": {
+      "raw": 4095,
+      "ts": 1796475992
+    },
+    "-P85J5jysacpIT26Bsyb": {
+      "raw": 4095,
+      "ts": 1796476003
+    },
+    "-P85J8eEvHx_mBbc7lp1": {
+      "raw": 4095,
+      "ts": 1796476016
+    },
+    "-P85JBSxy4iR2srkDNhb": {
+      "raw": 4095,
+      "ts": 1796476027
+    },
+    "-P85JEJpLNXaI3kJ0UPI": {
+      "raw": 4095,
+      "ts": 1796476039
+    },
+    "-P85JH5-BZzzyrT-jMb0": {
+      "raw": 4095,
+      "ts": 1796476051
+    },
+    "-P85JK8OZ7zxHXhYOlVq": {
+      "raw": 4095,
+      "ts": 1796476062
+    },
+    "-P85JMzdsv1ZDCC3o0x9": {
+      "raw": 4095,
+      "ts": 1796476074
+    },
+    "-P85JPlKAB_lo7zb7SZv": {
+      "raw": 4095,
+      "ts": 1796476086
+    },
+    "-P85JSi1fDxj2B8kuSyw": {
+      "raw": 4095,
+      "ts": 1796476098
+    },
+    "-P85JbkOHFlBfBUqyLlP": {
+      "raw": 4095,
+      "ts": 1796476125
+    },
+    "-P85JetFPaFmfQQQDvpN": {
+      "raw": 4095,
+      "ts": 1796476152
+    },
+    "-P85Jhene7c-E_v1UGTQ": {
+      "raw": 4095,
+      "ts": 1796476164
+    },
+    "-P85JkT2VgEpiaH6qHuk": {
+      "raw": 4095,
+      "ts": 1796476175
+    },
+    "-P85JnGK32JrFZmnnkNL": {
+      "raw": 4095,
+      "ts": 1796476186
+    },
+    "-P85Jq86UOad0SIpnflI": {
+      "raw": 4095,
+      "ts": 1796476198
+    },
+    "-P85Jt1vGEoOqHFyV42F": {
+      "raw": 4095,
+      "ts": 1796476210
+    },
+    "-P85JwByLZ-O32p3g-VW": {
+      "raw": 4095,
+      "ts": 1796476222
+    },
+    "-P85JzmsqRXhu__nYNuI": {
+      "raw": 4095,
+      "ts": 1796476235
+    },
+    "-P85K1ZSVY6bdRIEzclV": {
+      "raw": 4095,
+      "ts": 1796476249
+    },
+    "-P85K5-VTl0JOa7ONnOM": {
+      "raw": 4095,
+      "ts": 1796476260
+    },
+    "-P85K7pukJvb2y62JnIZ": {
+      "raw": 4095,
+      "ts": 1796476275
+    },
+    "-P85KAZUPFy6F7vGccDw": {
+      "raw": 4095,
+      "ts": 1796476286
+    },
+    "-P85KDMf2ks_x6OiPtXH": {
+      "raw": 4095,
+      "ts": 1796476297
+    },
+    "-P85KGL-sQSAgGNH_bqn": {
+      "raw": 4095,
+      "ts": 1796476309
+    },
+    "-P85KJ53MVbNZzvqvirv": {
+      "raw": 4095,
+      "ts": 1796476321
+    },
+    "-P85KLq4wRqb0mgs3Yq4": {
+      "raw": 4095,
+      "ts": 1796476332
+    },
+    "-P85KOk8lpHVf-rd-6ar": {
+      "raw": 4095,
+      "ts": 1796476344
+    },
+    "-P85KRdMFC-wyw1pAT7F": {
+      "raw": 4095,
+      "ts": 1796476356
+    },
+    "-P85KUT3oF29n-_5-SAz": {
+      "raw": 4095,
+      "ts": 1796476367
+    },
+    "-P85KXO8wAu1KepIkHlY": {
+      "raw": 4095,
+      "ts": 1796476379
+    },
+    "-P85K_WT_Ah7RzYKRyvA": {
+      "raw": 4095,
+      "ts": 1796476392
+    },
+    "-P85KcPm5lTP5hXBycNj": {
+      "raw": 4095,
+      "ts": 1796476404
+    },
+    "-P85Kf9r08o3brw1wAkQ": {
+      "raw": 4095,
+      "ts": 1796476416
+    },
+    "-P85Kh4vnlNzd3JBca9b": {
+      "raw": 4095,
+      "ts": 2
+    },
+    "-P85KjtCZnmseRWiRBSE": {
+      "raw": 4095,
+      "ts": 1796476435
+    },
+    "-P85Kmi5D_op7xG4GcRF": {
+      "raw": 4095,
+      "ts": 1796476446
+    },
+    "-P85KqA2XGTBvcF0i_IP": {
+      "raw": 4095,
+      "ts": 1796476458
+    },
+    "-P85Ksy2nxovz6mlx0dV": {
+      "raw": 4095,
+      "ts": 1796476472
+    },
+    "-P85Kw17lUJGC1PoNU_i": {
+      "raw": 4095,
+      "ts": 1796476483
+    },
+    "-P85L-6jOXqug6NjBG9U": {
+      "raw": 4095,
+      "ts": 1796476496
+    },
+    "-P85L23Mn4cjkDyTdqY-": {
+      "raw": 4095,
+      "ts": 1796476513
+    },
+    "-P85L4tMUdC2tfc-MvTA": {
+      "raw": 4095,
+      "ts": 1796476525
+    },
+    "-P85L7oa_IRpJnHhEzqa": {
+      "raw": 4095,
+      "ts": 1796476536
+    },
+    "-P85LAbbg1ZKzj-ZZpar": {
+      "raw": 4095,
+      "ts": 1796476548
+    },
+    "-P85LDMYDNiohhieAWSU": {
+      "raw": 4095,
+      "ts": 1796476560
+    },
+    "-P85LG8HLutk7yDSBppM": {
+      "raw": 4095,
+      "ts": 1796476571
+    },
+    "-P85LIzgd7YvPS-6IvR5": {
+      "raw": 4095,
+      "ts": 1796476582
+    },
+    "-P85LLnQaJ7Fl0ndGgca": {
+      "raw": 4095,
+      "ts": 1796476594
+    },
+    "-P85LOaE9-CB0wvH9Xal": {
+      "raw": 4095,
+      "ts": 1796476606
+    },
+    "-P85LRjr9B1W6rKCE393": {
+      "raw": 4095,
+      "ts": 1796476617
+    },
+    "-P85LUY3_Qo9Xnt5827x": {
+      "raw": 4095,
+      "ts": 1796476630
+    },
+    "-P85LXPnYn-LL_Pi-cm4": {
+      "raw": 4095,
+      "ts": 1796476641
+    },
+    "-P85L_DIAxNN3COHn84b": {
+      "raw": 4095,
+      "ts": 1796476653
+    },
+    "-P85Lc6dOjhtICm6Mpsx": {
+      "raw": 4095,
+      "ts": 1796476665
+    },
+    "-P85Lex0eEj3BqmhONHu": {
+      "raw": 4095,
+      "ts": 1796476676
+    },
+    "-P85LhlPXyjZATe2cN01": {
+      "raw": 4095,
+      "ts": 1796476688
+    },
+    "-P85LkZXNF-x0kTY1vps": {
+      "raw": 4095,
+      "ts": 1796476700
+    },
+    "-P85LnMsNO3GnDFvvci-": {
+      "raw": 4095,
+      "ts": 1796476711
+    },
+    "-P85LqDHvNxxRszV2S7z": {
+      "raw": 4095,
+      "ts": 1796476723
+    },
+    "-P85Lty1GoEKipiw2lQF": {
+      "raw": 4095,
+      "ts": 2
+    },
+    "-P85LwjhPNuGrCQ3r0bl": {
+      "raw": 4095,
+      "ts": 1796476750
+    },
+    "-P85LzZcq6viT4wQ3xvQ": {
+      "raw": 4095,
+      "ts": 1796476761
+    },
+    "-P85M1MwaouZHL1UhNpy": {
+      "raw": 170,
+      "ts": 1796476773
+    },
+    "-P85M5aB79ojxiZRKTwX": {
+      "raw": 153,
+      "ts": 2
+    },
+    "-P85M8T32R3Szi7WeeIe": {
+      "raw": 248,
+      "ts": 1796476801
+    },
+    "-P85MBDEiE5E6DKyj3d_": {
+      "raw": 134,
+      "ts": 1796476813
+    },
+    "-P85ME0LljoFcydmUrYV": {
+      "raw": 129,
+      "ts": 1796476824
+    },
+    "-P85MGpzOzxoweziRIcp": {
+      "raw": 137,
+      "ts": 1796476836
+    },
+    "-P85MJa4x-QnvYI320go": {
+      "raw": 296,
+      "ts": 1796476847
+    },
+    "-P85MMLA166l2oMQigsU": {
+      "raw": 139,
+      "ts": 1796476859
+    },
+    "-P85MP8Metep8Et1s8Yw": {
+      "raw": 152,
+      "ts": 1796476870
+    },
+    "-P85MRun4b1AlwAMKmMt": {
+      "raw": 171,
+      "ts": 1796476881
+    },
+    "-P85MUgXv0qxDIc8FCke": {
+      "raw": 365,
+      "ts": 1796476893
+    },
+    "-P85MXROECZCjj7LT86d": {
+      "raw": 229,
+      "ts": 1796476904
+    },
+    "-P85M_9sOSQQ0cQ_fQAB": {
+      "raw": 361,
+      "ts": 1796476915
+    },
+    "-P85Mbuv9qYgR8tXVSsZ": {
+      "raw": 331,
+      "ts": 1796476927
+    },
+    "-P85MejqCCKHfQ1JZIrO": {
+      "raw": 673,
+      "ts": 1796476938
+    },
+    "-P85MhUfW7_AVbQ_EgYv": {
+      "raw": 4095,
+      "ts": 1796476949
+    },
+    "-P85MkI2rqWnWVB04Wcv": {
+      "raw": 4095,
+      "ts": 1796476961
+    },
+    "-P85Mn6bEzpmbMmMcW3Z": {
+      "raw": 147,
+      "ts": 1796476972
+    },
+    "-P85Mrfpos-rnHRo5_6F": {
+      "raw": 335,
+      "ts": 1796476984
+    },
+    "-P85MyYsBLnAon-wGaOd": {
+      "raw": 236,
+      "ts": 1796477007
+    },
+    "-P85N1l8PN_gLIGoFi4U": {
+      "raw": 4095,
+      "ts": 1796477032
+    },
+    "-P85N4jz4qzZzUbaR3Gt": {
+      "raw": 4095,
+      "ts": 1796477048
+    },
+    "-P85N7ZZUjmTrXRpSwRg": {
+      "raw": 4095,
+      "ts": 1796477060
+    },
+    "-P85NAL7jtxnsdmVgWeQ": {
+      "raw": 4095,
+      "ts": 1796477072
+    },
+    "-P85ND9tKqi3vbNeg2uT": {
+      "raw": 4095,
+      "ts": 1796477083
+    },
+    "-P85NHJ2CQNp6cJ1vfOt": {
+      "raw": 4095,
+      "ts": 1796477094
+    },
+    "-P85NL23BuZGddc6bbk2": {
+      "raw": 4095,
+      "ts": 1796477111
+    },
+    "-P85NNtZtyWWiCqlf-VC": {
+      "raw": 4095,
+      "ts": 1796477127
+    },
+    "-P85NQgk59KSo5GNvh68": {
+      "raw": 4095,
+      "ts": 1796477139
+    },
+    "-P85NTWJK5-6cB317zfX": {
+      "raw": 4095,
+      "ts": 1796477150
+    },
+    "-P85NWMjaF9mP_SNmt6U": {
+      "raw": 4095,
+      "ts": 1796477162
+    },
+    "-P85NZA9_wAnG8soGTSJ": {
+      "raw": 4095,
+      "ts": 1796477173
+    },
+    "-P85NayFSbmBu8ANeQMZ": {
+      "raw": 4095,
+      "ts": 1796477185
+    },
+    "-P85Ndn3KNijYNq6GHaH": {
+      "raw": 4095,
+      "ts": 1796477196
+    },
+    "-P85NgZMxdBzmvsmOayX": {
+      "raw": 4095,
+      "ts": 1796477208
+    },
+    "-P85NjQ31xBINPNfEQps": {
+      "raw": 4095,
+      "ts": 1796477219
+    },
+    "-P85NmDLn4V7QmMAwRdI": {
+      "raw": 4095,
+      "ts": 1796477231
+    },
+    "-P85Np0Ic9jKFx4KwMe-": {
+      "raw": 4095,
+      "ts": 1796477242
+    },
+    "-P85Nrn1fpe2UtYqrQ4I": {
+      "raw": 4095,
+      "ts": 1796477254
+    },
+    "-P85Nu_zmaLiFvFqWPnf": {
+      "raw": 4095,
+      "ts": 1796477265
+    },
+    "-P85NxOBfMW3wS7dosqn": {
+      "raw": 4095,
+      "ts": 1796477276
+    },
+    "-P85O-BeIZIAIvFUDqnx": {
+      "raw": 4095,
+      "ts": 1796477288
+    },
+    "-P85O1zyB0Ks7Z1Nl0dV": {
+      "raw": 4095,
+      "ts": 1796477299
+    },
+    "-P85O4lIWOpIwEiUn6gs": {
+      "raw": 4095,
+      "ts": 1796477311
+    },
+    "-P85O7Y1vsJJ3tkeMPCN": {
+      "raw": 4095,
+      "ts": 1796477322
+    },
+    "-P85Q7DsSE6WQPU8Gk_Z": {
+      "raw": 4092,
+      "ts": 2
+    },
+    "-P85QAWOoQvE7B7K-y8c": {
+      "raw": 4095,
+      "ts": 13
+    },
+    "-P85QDfLYwAQQKLqCpld": {
+      "raw": 4095,
+      "ts": 4
+    },
+    "-P85QGY7MMBlKS82EDBW": {
+      "raw": 4095,
+      "ts": 1796477883
+    },
+    "-P85QJRWarvCq3_Wgm_z": {
+      "raw": 4095,
+      "ts": 1796477895
+    },
+    "-P85QNopqKc_GKuh2UwX": {
+      "raw": 4095,
+      "ts": 2
+    },
+    "-P85Q_RWaQ6j5X5FjKpa": {
+      "raw": 864,
+      "ts": 1796477941
+    },
+    "-P85QabseuEKbAaPxtlo": {
+      "raw": 4095,
+      "ts": 1796477924
+    },
+    "-P85QcaiNBvUKQa1DV0K": {
+      "raw": 4095,
+      "ts": 1796477976
+    },
+    "-P85QgK9uKCoiuUlZCSq": {
+      "raw": 4095,
+      "ts": 1796477989
+    },
+    "-P85QkH2TJg4PypjIXRT": {
+      "raw": 1049,
+      "ts": 1796478006
+    },
+    "-P85QohxyxUTDA41d4pk": {
+      "raw": 980,
+      "ts": 1796478023
+    },
+    "-P85Qs9mdPgCfl8k6-5x": {
+      "raw": 590,
+      "ts": 1796478040
+    },
+    "-P85Quy-zKXL9FFbSExo": {
+      "raw": 294,
+      "ts": 1796478053
+    },
+    "-P85QxiDhQG_x9tiDrY7": {
+      "raw": 2051,
+      "ts": 1796478064
+    },
+    "-P85R-Uf5k09UYwLhLRR": {
+      "raw": 555,
+      "ts": 1796478075
+    },
+    "-P85R2GTPMNkvLlgSVqa": {
+      "raw": 1065,
+      "ts": 1796478087
+    },
+    "-P85R52vwhjWilbh8CKu": {
+      "raw": 171,
+      "ts": 1796478098
+    },
+    "-P85R7qKVPLEQb1co5jD": {
+      "raw": 4095,
+      "ts": 1796478110
+    },
+    "-P85RB_lLAUW3NIauUOx": {
+      "raw": 4095,
+      "ts": 1796478121
+    },
+    "-P85RIN76VEliunKjBgh": {
+      "raw": 4095,
+      "ts": 1796478139
+    },
+    "-P85RLyAJ1gbVm-3xZDE": {
+      "raw": 4095,
+      "ts": 1796478164
+    },
+    "-P85ROlO4ElnqG0fGttZ": {
+      "raw": 4095,
+      "ts": 1796478179
+    },
+    "-P85RVZHd-anMuHfJKK-": {
+      "raw": 4095,
+      "ts": 1796478206
+    },
+    "-P85RYsHvAJlbKwGnzYY": {
+      "raw": 4095,
+      "ts": 1796478219
+    },
+    "-P85RaiadxkWSyhJ-oeE": {
+      "raw": 4095,
+      "ts": 1796478232
+    },
+    "-P85RdWIOt_K6zZr_zVJ": {
+      "raw": 4095,
+      "ts": 1796478243
+    },
+    "-P85RgL8N235gF28iQ07": {
+      "raw": 4095,
+      "ts": 1796478255
+    },
+    "-P85RjA5GdgDiS5hE6A1": {
+      "raw": 4095,
+      "ts": 1796478266
+    },
+    "-P85RmAXtaEZXeKM7NnA": {
+      "raw": 4095,
+      "ts": 1796478279
+    },
+    "-P85RozxMoRW8zC4B1AD": {
+      "raw": 4095,
+      "ts": 1796478290
+    },
+    "-P85RrooguZySM6roIaR": {
+      "raw": 4095,
+      "ts": 1796478302
+    },
+    "-P85Rubt8sRjbnTl5Yo8": {
+      "raw": 4095,
+      "ts": 1796478313
+    },
+    "-P85RxQaDOc7ffAwc002": {
+      "raw": 4095,
+      "ts": 1796478325
+    },
+    "-P85S-DLCC58xDF-owSZ": {
+      "raw": 4095,
+      "ts": 1796478336
+    },
+    "-P85S1xzMP7Wuu6rBwaB": {
+      "raw": 4095,
+      "ts": 1796478348
+    },
+    "-P85S4jnH8D5w7LLQj92": {
+      "raw": 4095,
+      "ts": 1796478359
+    },
+    "-P85S7Uq6bL7SKr9p-Qo": {
+      "raw": 4095,
+      "ts": 1796478370
+    },
+    "-P85SAI2L4CRBNqu5AEA": {
+      "raw": 4095,
+      "ts": 1796478382
+    },
+    "-P85SD3_SF98m8f3zxiw": {
+      "raw": 4095,
+      "ts": 1796478393
+    },
+    "-P85SFrrboR80hxveQKK": {
+      "raw": 4095,
+      "ts": 1796478405
+    },
+    "-P85SIi7zKc2INXrVXGk": {
+      "raw": 4095,
+      "ts": 1796478416
+    },
+    "-P85SLZeKUC6c9Oi0UXv": {
+      "raw": 4095,
+      "ts": 1796478428
+    },
+    "-P85SOQR98MS_gAKQLIP": {
+      "raw": 4095,
+      "ts": 1796478439
+    },
+    "-P85SRGebPTCIu1AfLS0": {
+      "raw": 4095,
+      "ts": 1796478451
+    },
+    "-P85SU5GV_emXXo0pJs2": {
+      "raw": 4095,
+      "ts": 1796478463
+    },
+    "-P85SX4iyDhnHHP_u7i0": {
+      "raw": 4095,
+      "ts": 1796478474
+    },
+    "-P85S_0bWibtXWS0VduP": {
+      "raw": 4095,
+      "ts": 1796478487
+    },
+    "-P85SbriXtLK2qwk9z42": {
+      "raw": 4093,
+      "ts": 1796478499
+    },
+    "-P85Sedisbck15Ew-eIa": {
+      "raw": 4095,
+      "ts": 1796478510
+    },
+    "-P85ShnB7mye2kALCFwx": {
+      "raw": 4095,
+      "ts": 1796478522
+    },
+    "-P85Slgfl2yR3rHL1nSL": {
+      "raw": 4095,
+      "ts": 1796478535
+    },
+    "-P85SoWcXLVSLNzKD86V": {
+      "raw": 4095,
+      "ts": 1796478550
+    },
+    "-P85SrKFmrcWID-WwJ4Z": {
+      "raw": 4095,
+      "ts": 1796478562
+    },
+    "-P85SvDlzhNthkkZYozS": {
+      "raw": 4095,
+      "ts": 1796478574
+    },
+    "-P85SziJw147qjULO8rG": {
+      "raw": 4095,
+      "ts": 1796478594
+    },
+    "-P85T2Fao2e_k4NFJGnJ": {
+      "raw": 4095,
+      "ts": 1796478608
+    },
+    "-P85T7UzhZSECGxelJzt": {
+      "raw": 4095,
+      "ts": 1796478627
+    },
+    "-P85TBQ0nCzxUmVPKDdn": {
+      "raw": 4095,
+      "ts": 1796478649
+    },
+    "-P85TEBhU7ukFxTRVKeY": {
+      "raw": 4095,
+      "ts": 1796478660
+    },
+    "-P85TH0Jtvi9kdyL0Uwg": {
+      "raw": 949,
+      "ts": 1796478671
+    },
+    "-P85TJoVnl1gzkI6H34N": {
+      "raw": 505,
+      "ts": 1796478683
+    },
+    "-P85TMjlQkym-WrbjlZ4": {
+      "raw": 122,
+      "ts": 1796478694
+    },
+    "-P85TPXwRXU0jd6WpgaN": {
+      "raw": 397,
+      "ts": 1796478706
+    },
+    "-P85TSRdnLAgt3fc9ld2": {
+      "raw": 259,
+      "ts": 1796478718
+    },
+    "-P85TVBkDvfbGEeUO_vB": {
+      "raw": 126,
+      "ts": 1796478730
+    },
+    "-P85TXzlbGCR-OwA3s3T": {
+      "raw": 437,
+      "ts": 1796478741
+    },
+    "-P85T_lJmSRyXAnNPqG6": {
+      "raw": 400,
+      "ts": 1796478752
+    },
+    "-P85TcZf3HJUIhE5j68I": {
+      "raw": 462,
+      "ts": 1796478764
+    },
+    "-P85TfL1SiFM7VHDZ7uD": {
+      "raw": 455,
+      "ts": 1796478775
+    },
+    "-P85Tp8tFHy4Uy4iCAnz": {
+      "raw": 273,
+      "ts": 1796478787
+    },
+    "-P85TvdZxBp4fU2srv9Z": {
+      "raw": 329,
+      "ts": 1796478832
+    },
+    "-P85TzBaByyPeSnU0ys_": {
+      "raw": 125,
+      "ts": 1796478853
+    },
+    "-P85U0wWqApW2g4wCe-Z": {
+      "raw": 421,
+      "ts": 1796478868
+    },
+    "-P85U3tL1c1pBPw4phfo": {
+      "raw": 446,
+      "ts": 1796478879
+    },
+    "-P85U72g9xh70L08PYO-": {
+      "raw": 413,
+      "ts": 1796478891
+    },
+    "-P85U9n4LpPEOEuDdpfI": {
+      "raw": 321,
+      "ts": 1796478904
+    },
+    "-P85UCdSMdzRBccD5xgj": {
+      "raw": 153,
+      "ts": 1796478915
+    },
+    "-P85UI7X8zTqT7K0GIZ_": {
+      "raw": 199,
+      "ts": 1796478927
+    },
+    "-P85UKzajvwcNeeomgfI": {
+      "raw": 330,
+      "ts": 1796478950
+    },
+    "-P85USEHBCjhRB3qiSXL": {
+      "raw": 115,
+      "ts": 1796478977
+    },
+    "-P85UiZb7cYvxLUF18Jw": {
+      "raw": 179,
+      "ts": 1796479007
+    },
+    "-P85UnH9a0BfzHXYWLGy": {
+      "raw": 373,
+      "ts": 1796479062
+    },
+    "-P85UrBstOAiEtjG4lZW": {
+      "raw": 263,
+      "ts": 1796479083
+    },
+    "-P85Uw9f0hqWRlXosU9m": {
+      "raw": 159,
+      "ts": 1796479097
+    },
+    "-P85V-MKLFk7dJsa9FNY": {
+      "raw": 198,
+      "ts": 1796479121
+    },
+    "-P85VCYZn8VjeWztSl8H": {
+      "raw": 422,
+      "ts": 1796479171
+    },
+    "-P85VIJvbam2eb0PZzKx": {
+      "raw": 104,
+      "ts": 1796479190
+    },
+    "-P85VPftWf7U4HyNYrF1": {
+      "raw": 410,
+      "ts": 1796479231
+    },
+    "-P85VT5wzLt2iBhaXbA0": {
+      "raw": 117,
+      "ts": 1796479243
+    },
+    "-P85VX_tMFyjyC_kWzf2": {
+      "raw": 383,
+      "ts": 1796479259
+    },
+    "-P85VhOU3QQEyDj6fwyu": {
+      "raw": 172,
+      "ts": 1796479306
+    },
+    "-P85VkLchBR4gJZlRjGV": {
+      "raw": 182,
+      "ts": 1796479319
+    },
+    "-P85VnQGpIIyO1raPy2Y": {
+      "raw": 233,
+      "ts": 1796479331
+    },
+    "-P85VyR1IK8_i6muX_Vm": {
+      "raw": 478,
+      "ts": 1796479360
+    },
+    "-P85W0Oc-9_qnWSRlx5V": {
+      "raw": 541,
+      "ts": 1796479389
+    },
+    "-P85W3A021SI5GRsx528": {
+      "raw": 414,
+      "ts": 1796479401
+    },
+    "-P85W63YNQK_ipMasJ2e": {
+      "raw": 401,
+      "ts": 1796479413
+    },
+    "-P85W8roJsjSiqEZe631": {
+      "raw": 257,
+      "ts": 1796479424
+    },
+    "-P85WBdMUIAqAfxRd9M0": {
+      "raw": 253,
+      "ts": 1796479436
+    },
+    "-P85WEq3rJy3_mvHveNp": {
+      "raw": 431,
+      "ts": 1796479447
+    },
+    "-P85WHjmZV67ufiC4_37": {
+      "raw": 123,
+      "ts": 1796479461
+    },
+    "-P85WKs5E-E8xelB6NGq": {
+      "raw": 378,
+      "ts": 1796479472
+    },
+    "-P85WNezyVpAEvPSM85q": {
+      "raw": 133,
+      "ts": 1796479485
+    },
+    "-P85WQRbikEbwjLdUCRz": {
+      "raw": 276,
+      "ts": 1796479497
+    },
+    "-P85WTBoaQsyn9q-a99o": {
+      "raw": 428,
+      "ts": 1796479508
+    },
+    "-P85WW3wxuS4VMcuA_K4": {
+      "raw": 442,
+      "ts": 1796479519
+    },
+    "-P85WZRhT3DdajkYJwSJ": {
+      "raw": 319,
+      "ts": 1796479531
+    },
+    "-P85WbGLOSxF4YHkm_f8": {
+      "raw": 284,
+      "ts": 1796479545
+    },
+    "-P85We1-O_hFVLWw9IYD": {
+      "raw": 580,
+      "ts": 1796479556
+    },
+    "-P85WgyWXUqFdztBlIup": {
+      "raw": 423,
+      "ts": 1796479568
+    },
+    "-P85WjqOBqgTvgYG4AkY": {
+      "raw": 300,
+      "ts": 1796479580
+    },
+    "-P85WmjlgEucBBXlI-fu": {
+      "raw": 374,
+      "ts": 1796479592
+    },
+    "-P85WpXXd5ya7Rk_3-Li": {
+      "raw": 403,
+      "ts": 1796479603
+    },
+    "-P85WsHzA1dD13G4boyN": {
+      "raw": 139,
+      "ts": 1796479615
+    },
+    "-P85WvCr2ukmlLQ6SLfF": {
+      "raw": 298,
+      "ts": 1796479626
+    },
+    "-P85X1DH4ubCFBb_BhqP": {
+      "raw": 426,
+      "ts": 1796479654
+    },
+    "-P85X4Iz5Shf7vI-ODfz": {
+      "raw": 433,
+      "ts": 1796479667
+    },
+    "-P85X73cEOfdhTqDBHhl": {
+      "raw": 176,
+      "ts": 1796479679
+    },
+    "-P85XA5SGta_hLKJawdS": {
+      "raw": 353,
+      "ts": 1796479691
+    },
+    "-P85XCvCg5hclbd87Rqo": {
+      "raw": 453,
+      "ts": 1796479703
+    },
+    "-P85XFgOu4zbfMxQlBVA": {
+      "raw": 205,
+      "ts": 1796479715
+    },
+    "-P85XIRc7wXc9Hw_MEZ7": {
+      "raw": 396,
+      "ts": 1796479726
+    },
+    "-P85XLD11-pue82wiFg3": {
+      "raw": 401,
+      "ts": 1796479737
+    },
+    "-P85XO2-jhcsnjyefw3j": {
+      "raw": 398,
+      "ts": 1796479749
+    },
+    "-P85XS4FdfUR0AIbo2a9": {
+      "raw": 277,
+      "ts": 1796479760
+    },
+    "-P85XUq1hiWQDE-xDS3q": {
+      "raw": 166,
+      "ts": 1796479777
+    },
+    "-P85XXaKX1mrd1FNul6P": {
+      "raw": 347,
+      "ts": 1796479788
+    },
+    "-P85X_RbNgA6iJPH-Que": {
+      "raw": 136,
+      "ts": 1796479799
+    },
+    "-P85XcGUNWtu9wpt2aHG": {
+      "raw": 388,
+      "ts": 1796479811
+    },
+    "-P85XfdrEgKX0YBizg-k": {
+      "raw": 399,
+      "ts": 1796479823
+    },
+    "-P85Xim8h1ezdGKDqq_Q": {
+      "raw": 403,
+      "ts": 1796479837
+    },
+    "-P85Xlk2xFcY4HFDuzJ8": {
+      "raw": 377,
+      "ts": 1796479850
+    },
+    "-P85XoWUVCMkLjdlX7M_": {
+      "raw": 382,
+      "ts": 1796479862
+    },
+    "-P85XrTXm7TfpL4HVb2-": {
+      "raw": 316,
+      "ts": 1796479873
+    },
+    "-P85XuoYQo6KJs1WQAwE": {
+      "raw": 417,
+      "ts": 1796479885
+    },
+    "-P85XxdPkrIC4PKqs0mf": {
+      "raw": 150,
+      "ts": 1796479899
+    },
+    "-P85Y-n9CXXVvPeiHKVs": {
+      "raw": 108,
+      "ts": 1796479910
+    },
+    "-P85Y36taPpaKZvZoplP": {
+      "raw": 179,
+      "ts": 1796479925
+    },
+    "-P85Y5x4C6xkgoA347Ta": {
+      "raw": 400,
+      "ts": 1796479937
+    },
+    "-P85Y8joAfBHvDkXGQ7T": {
+      "raw": 369,
+      "ts": 1796479948
+    },
+    "-P85YEaitJfWZgQMPqX0": {
+      "raw": 390,
+      "ts": 1796479960
+    },
+    "-P85YHOdFpjhrFncJI92": {
+      "raw": 451,
+      "ts": 1796479984
+    },
+    "-P85YKEuwDE9N3t--vK3": {
+      "raw": 158,
+      "ts": 1796479995
+    }
+  }
+}
